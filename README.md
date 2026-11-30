@@ -41,7 +41,7 @@ If you get a black screen after root, and you had magisk modules installed befor
 - Internet kill switch and Domain Blocker
 - Wireless ADB Setup
 - Manual Fan Controller
-- Battery Charge Limter
+- Battery Charge Limiter
 - Frida-Server 
 - Meta Based Zygisk "Fix"
 - Build type spoofer (user, userdebug, eng)
